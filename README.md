@@ -9,7 +9,7 @@ OLED beserta persentase kelembapan relatif dan kategorinya (KERING,
 NORMAL, BERMINYAK). Begitu angkanya di bawah ambang kering, layar
 berkedip memberi peringatan "KULIT KERING!".
 
-Video Short (60 detik): link menyusul setelah upload
+Video Short (60 detik): https://youtube.com/shorts/InKK2CfHvdU
 
 ## Cara kerja
 
