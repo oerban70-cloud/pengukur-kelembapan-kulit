@@ -1,3 +1,8 @@
+/*
+ * Video YouTube (Short): https://youtube.com/shorts/InKK2CfHvdU
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+
 // PengukurKelembapanKulit — Pengukur kelembapan kulit (ESP32 + sensor kulit analog)
 // ---------------------------------------------------------------------------
 // Tempelkan dua elektroda sensor kelembapan kulit di permukaan kulit.
